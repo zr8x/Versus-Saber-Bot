@@ -1,0 +1,27 @@
+{
+  "name": "versus-saber-bot",
+  "version": "1.0.0",
+  "description": "The Discord bot for Versus Saber",
+  "homepage": "https://github.com/zr8x/Versus-Saber-Bot#readme",
+  "bugs": {
+    "url": "https://github.com/zr8x/Versus-Saber-Bot/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/zr8x/Versus-Saber-Bot.git"
+  },
+  "license": "MIT",
+  "author": "zr8x",
+  "type": "module",
+  "main": "index.js",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "dependencies": {
+    "discord.js": "^14.27.0",
+    "dotenv": "^17.4.2",
+    "fs": "^0.0.1-security",
+    "path": "^0.12.7",
+    "url": "^0.11.4"
+  }
+}
